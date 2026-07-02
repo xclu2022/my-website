@@ -162,7 +162,7 @@ a {
 
 .hero {
   position: relative;
-  min-height: 92vh;
+  min-height: 86vh;
   display: grid;
   align-items: end;
   overflow: hidden;
@@ -276,6 +276,57 @@ p {
   background: var(--white);
 }
 
+.home-section {
+  padding: clamp(54px, 8vw, 90px) clamp(18px, 7vw, 88px);
+  border-bottom: 1px solid var(--line);
+  background: var(--white);
+}
+
+.home-section--summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
+  gap: clamp(24px, 5vw, 70px);
+  align-items: end;
+  background: var(--paper);
+}
+
+.home-section--summary p:last-child {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.section-heading a {
+  color: var(--green);
+  font-weight: 800;
+}
+
+.publication-preview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.publication-preview article {
+  min-height: 190px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fbfaf6;
+}
+
+.publication-preview p {
+  margin-top: 14px;
+  color: var(--muted);
+}
+
 .page {
   min-height: calc(100vh - 104px);
   padding: 138px clamp(18px, 7vw, 88px) clamp(56px, 8vw, 96px);
@@ -359,6 +410,64 @@ p {
   margin-top: 12px;
   color: var(--green);
   font-weight: 800;
+}
+
+.methods-panel,
+.profile-links {
+  max-width: 1040px;
+  margin-top: clamp(36px, 6vw, 72px);
+}
+
+.methods-panel {
+  padding: clamp(26px, 4vw, 42px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.method-grid,
+.profile-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.method-grid {
+  margin-top: 26px;
+}
+
+.method-grid article,
+.profile-links a {
+  padding: 20px;
+  border-left: 4px solid var(--blue);
+  background: #fbfaf6;
+}
+
+.method-grid p {
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+.profile-links a {
+  display: block;
+}
+
+.profile-links span,
+.profile-links strong {
+  display: block;
+}
+
+.profile-links span {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.profile-links strong {
+  margin-top: 6px;
+  color: var(--green-deep);
 }
 
 .section {
@@ -570,7 +679,11 @@ p {
   .project-grid,
   .skill-list,
   .interest-list,
-  .notes {
+  .notes,
+  .publication-preview,
+  .home-section--summary,
+  .method-grid,
+  .profile-links {
     grid-template-columns: 1fr;
   }
 
