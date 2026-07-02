@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Personal website for an ecology student interested in fieldwork, conservation, data analysis, and environmental storytelling."
+    >
+    <title>Your Name | Ecology Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top">Your Name</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Introduction">
+        <img
+          class="hero__image"
+          src="assets/fieldwork-hero.png"
+          alt="Ecology fieldwork tools near a coastal wetland at golden hour."
+        >
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+          <p class="eyebrow">Ecology student</p>
+          <h1>Field observations, clean data, and better stories for living landscapes.</h1>
+          <p class="hero__intro">
+            I study biodiversity, conservation, and environmental change through hands-on
+            fieldwork and thoughtful data analysis.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#projects">View projects</a>
+            <a class="button button--secondary" href="mailto:your.email@example.com">Email me</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section--intro">
+        <div class="section__label">About</div>
+        <div class="section__body">
+          <h2>Curious about the places where ecology meets evidence.</h2>
+          <p>
+            I am an ecology student developing skills in field survey design, species
+            identification, spatial thinking, and reproducible analysis. My interests include
+            habitat restoration, wetland ecology, urban biodiversity, and how communities can
+            make environmental decisions with clearer evidence.
+          </p>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section__label">Selected work</div>
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-card__meta">Field ecology</p>
+            <h3>Coastal Habitat Survey</h3>
+            <p>
+              Designed a simple quadrat-based survey to compare vegetation structure across
+              disturbed and recovering dune habitats.
+            </p>
+          </article>
+          <article class="project-card">
+            <p class="project-card__meta">Data analysis</p>
+            <h3>Penguin Morphometrics</h3>
+            <p>
+              Explored relationships between body mass, bill size, island, and species using
+              reproducible R workflows and clear visual summaries.
+            </p>
+          </article>
+          <article class="project-card">
+            <p class="project-card__meta">Conservation</p>
+            <h3>Urban Biodiversity Notes</h3>
+            <p>
+              Built a small observation log to connect local species records with habitat
+              features, seasonality, and management questions.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section section--split">
+        <div>
+          <div class="section__label">Skills</div>
+          <h2>Tools I am building confidence with</h2>
+        </div>
+        <ul class="skill-list" aria-label="Skills">
+          <li>Field sampling</li>
+          <li>Species ID</li>
+          <li>R and Quarto</li>
+          <li>Data visualisation</li>
+          <li>GIS basics</li>
+          <li>Scientific writing</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Open to fieldwork, research projects, and collaboration.</h2>
+        </div>
+        <a class="button button--primary" href="mailto:your.email@example.com">your.email@example.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Your Name. Built for GitHub Pages.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
