@@ -57,6 +57,13 @@ a {
   backdrop-filter: blur(14px);
 }
 
+.subpage .site-header {
+  color: var(--ink);
+  background: rgba(247, 243, 234, 0.96);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(14px);
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -110,7 +117,10 @@ a {
 }
 
 .site-header.is-scrolled .primary-nav a:hover,
-.site-header.is-scrolled .primary-nav a:focus-visible {
+.site-header.is-scrolled .primary-nav a:focus-visible,
+.subpage .primary-nav a:hover,
+.subpage .primary-nav a:focus-visible,
+.primary-nav a.is-active {
   background: rgba(47, 104, 72, 0.12);
 }
 
@@ -257,6 +267,47 @@ p {
   color: var(--white);
   border-color: rgba(255, 255, 255, 0.5);
   background: rgba(255, 255, 255, 0.08);
+}
+
+.page {
+  min-height: calc(100vh - 104px);
+  padding: 138px clamp(18px, 7vw, 88px) clamp(56px, 8vw, 96px);
+}
+
+.page-header {
+  max-width: 880px;
+  margin-bottom: clamp(34px, 6vw, 72px);
+}
+
+.page-header h1 {
+  color: var(--green-deep);
+  font-size: clamp(2.3rem, 6vw, 4.8rem);
+}
+
+.page-content {
+  max-width: 820px;
+  padding: clamp(26px, 4vw, 42px);
+  border-left: 5px solid var(--green);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.page-content p {
+  color: var(--muted);
+  font-size: 1.12rem;
+}
+
+.page-content p + p,
+.page-content p + .button {
+  margin-top: 18px;
+}
+
+.page-grid {
+  margin-top: 0;
+}
+
+.page-list {
+  max-width: 820px;
 }
 
 .section {
