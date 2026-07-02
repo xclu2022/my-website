@@ -17,13 +17,29 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header class="site-header" aria-label="Primary navigation">
-      <a class="brand" href="#top">Your Name</a>
-      <nav>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand__mark">E</span>
+        <span>
+          <strong>Your Name</strong>
+          <small>Ecology student</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
         <a href="#about">About</a>
+        <a href="#research">Research interests</a>
         <a href="#projects">Projects</a>
+        <a href="#field-notes">Field notes</a>
         <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
+        <a class="nav-button" href="#contact">Contact</a>
       </nav>
     </header>
 
@@ -44,7 +60,7 @@
           </p>
           <div class="hero__actions">
             <a class="button button--primary" href="#projects">View projects</a>
-            <a class="button button--secondary" href="mailto:your.email@example.com">Email me</a>
+            <a class="button button--secondary" href="#contact">Get in touch</a>
           </div>
         </div>
       </section>
@@ -59,6 +75,27 @@
             habitat restoration, wetland ecology, urban biodiversity, and how communities can
             make environmental decisions with clearer evidence.
           </p>
+        </div>
+      </section>
+
+      <section id="research" class="section section--research">
+        <div class="section__label">Research interests</div>
+        <div class="interest-list">
+          <article>
+            <span>01</span>
+            <h3>Habitat restoration</h3>
+            <p>Tracking how plant communities recover after disturbance and management.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Wetland ecology</h3>
+            <p>Understanding species, water, and seasonal change in dynamic ecosystems.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Urban biodiversity</h3>
+            <p>Finding practical ways to support native species in shared city landscapes.</p>
+          </article>
         </div>
       </section>
 
@@ -87,6 +124,28 @@
             <p>
               Built a small observation log to connect local species records with habitat
               features, seasonality, and management questions.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="field-notes" class="section section--notes">
+        <div class="section__label">Field notes</div>
+        <div class="notes">
+          <article>
+            <time datetime="2026-07">July 2026</time>
+            <h3>Learning to turn observations into useful records</h3>
+            <p>
+              Good field notes capture what was seen, where it happened, and why it might
+              matter later. This section can become a short blog or research diary.
+            </p>
+          </article>
+          <article>
+            <time datetime="2026-06">June 2026</time>
+            <h3>From field notebook to reproducible analysis</h3>
+            <p>
+              A place to document small workflows, R plots, survey reflections, and lessons
+              from ecology classes or independent projects.
             </p>
           </article>
         </div>
