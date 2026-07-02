@@ -1,17 +1,17 @@
-# Personal Ecology Website
+# Xiancheng Lu Personal Website
 
-A lightweight personal website for an ecology student, ready to publish with GitHub Pages.
+A lightweight personal website for Xiancheng Lu, ready to publish with GitHub Pages.
 
 ## Customize
 
-Edit `index.html` and replace:
+Edit the HTML files to update:
 
-- `Your Name`
-- `your.email@example.com`
-- project descriptions
-- skills and interests
+- biography text
+- publications
+- projects and experience
+- skills and research interests
 
-The generated hero image lives at `assets/fieldwork-hero.png`.
+The generated hero image lives at `assets/fieldwork-hero.png`, and the CV PDF lives at `assets/documents/cv-xiancheng-lu.pdf`.
 
 ## Run locally
 

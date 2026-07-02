@@ -269,6 +269,13 @@ p {
   background: rgba(255, 255, 255, 0.08);
 }
 
+.button--light {
+  margin-left: 10px;
+  color: var(--green-deep);
+  border-color: var(--line);
+  background: var(--white);
+}
+
 .page {
   min-height: calc(100vh - 104px);
   padding: 138px clamp(18px, 7vw, 88px) clamp(56px, 8vw, 96px);
@@ -308,6 +315,50 @@ p {
 
 .page-list {
   max-width: 820px;
+}
+
+.timeline {
+  display: grid;
+  gap: 16px;
+  max-width: 900px;
+  margin-top: 26px;
+}
+
+.timeline article,
+.publication-list article {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.timeline span {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--blue);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.timeline p,
+.publication-list p {
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+.publication-list {
+  display: grid;
+  gap: 16px;
+  max-width: 980px;
+}
+
+.publication-list a {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--green);
+  font-weight: 800;
 }
 
 .section {
@@ -531,6 +582,11 @@ p {
   .site-footer {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .button--light {
+    margin-left: 0;
+    margin-top: 10px;
   }
 }
 
